@@ -1,0 +1,2 @@
+# Variables.
+number = 10
